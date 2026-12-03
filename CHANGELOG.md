@@ -2,6 +2,25 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.1 (2026-12-03)
+
+**To-dos follow a renamed folder, a deleted one is asked about, and the desktop app checks off AI work itself.**
+
+#### Why
+- After a project folder was renamed, its to-dos were no longer found in it: `terminal-itda todo` said there were none, and AI work there didn't check them off
+- The to-dos of a deleted folder stayed on with nothing to take them up
+- The desktop to-do app only saw an AI's finished to-dos once the phone had connected, and had no way to ask for a check
+- The desktop to-do app left open overnight stayed on the day before
+- A long conversation could drop out of the list
+
+#### What's changed
+- A folder renamed on the computer is found by itself: its AIs see and check off the to-dos under the new name at once, and the phone and the desktop app ask once whether to move them to the new name
+- A deleted project folder is asked about in a popup: delete the to-dos left (finished ones stay, with undo) or keep them; not asked while another computer still has the folder
+- Desktop to-do app: a "Check finished to-dos" button has this computer look at its AIs' work now and says how many were checked off; it also takes them every minute, without the phone
+- Desktop to-do app: moves to the new day at midnight and when its window comes back; in a category, earlier finished to-dos can be loaded
+- macOS: the to-do app's title bar shows its name only, as Mac apps do
+- A long conversation whose title is far from both ends of its record stays in the list
+
 ## 1.0.0 (2026-11-27)
 
 **To-dos on your computers, a desktop to-do app, and a faster phone connection.**
