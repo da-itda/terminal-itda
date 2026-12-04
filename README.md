@@ -20,23 +20,23 @@ It has two parts: a phone app, and a small program you install on your computer.
 - Answer the AI's questions (run this command? which option?) with a tap: the choices show on the phone
 - Send photos, screenshots or clipboard images for the AI to look at
 - Tap a file the AI mentions (`docs/PLAN.md:12`) to read it from the computer
-- See how much of your Claude and Codex plan is left, and when it resets
+- See how much of your Claude, Codex and Antigravity plan is left, and when it resets
 - Keep a laptop awake, even with the lid closed, and see its battery and heat (Pro)
 
-The chat view works with Claude Code and Codex. Any other command-line tool (Gemini CLI, aider, and so on) works in the terminal view.
+Whatever AI you run on your computer shows in the app, found from what is installed and running there: as a chat where its conversation can be read (Claude Code, Codex, Antigravity CLI, Hermes), otherwise as its screen. A new AI is recognized from a list updated every day, with no update to install.
 
-If you already use herdr, Orca or cmux, their agents show up in the app too, so you keep working in the tools you use now. What each one is doing comes from the tool itself, so the AIs it knows (OpenCode, Gemini, Grok, Hermes, OpenClaw, Codebuff, Command Code and many more) show as working, waiting for you, or done.
+If you already use herdr, Orca or cmux, their agents show up in the app too, so you keep working in the tools you use now, each shown as working, waiting for you, or done.
 
 ## Works with
 
 - **Phones:** Android (Google Play), iPhone (App Store)
 - **Watches:** notifications on Wear OS, Galaxy Watch and Apple Watch (no watch app needed)
 - **Computers:** macOS 13 or later, Linux with systemd, Windows 10 (1809) or later; Intel/AMD and ARM
-- **AI coding agents, chat view:** Claude Code, Codex, Hermes
-- **Other AI agents, status (working, needs you, done):** OpenCode, Gemini CLI, Grok, Codebuff, Command Code, OpenClaw, Qwen Code, Kimi, Amp, Droid, Cursor Agent, Copilot CLI, aider, Goose, Crush, Kilo, Cline, DeepSeek, Mistral Vibe and more
-- **AI workspace tools:** herdr, Orca, cmux
-- **Plain terminals:** tmux (full control from the phone), iTerm2 (read and send), macOS Terminal (take the conversation over to the phone), Windows and other terminals (status)
-- **ACP (Agent Client Protocol) agents:** Hermes, OpenCode, Goose, Gemini CLI, Copilot, Qwen Code, Kimi, Kilo, Cursor, Cline, OpenClaw, Droid, Auggie, Mistral Vibe, Amp, Pi
+- **AI on your computer:** whatever AI you run there shows on your phone — found from what is installed and running, not from a fixed list. New AIs are recognized from a list updated every day, with no update to install
+  - As a chat where its conversation can be read (Claude Code, Codex, Antigravity CLI, Hermes), otherwise as its screen
+  - Started from the phone: any AI installed there, the ones you use most first
+  - Plan usage left: Claude, Codex, Antigravity
+- **Where it runs:** herdr, Orca, cmux, tmux, iTerm2, Ghostty, macOS Terminal, Windows consoles — type and press keys from the phone; any other terminal: take the work over to the phone
 - **Local models:** Ollama, LM Studio
 - **Remote access:** Tailscale (SSH from your phone, and between your computers)
 
