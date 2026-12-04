@@ -27,7 +27,7 @@ It has two parts: a phone app, and a small program you install on your computer.
 
 Whatever AI you run on your computer shows in the app, found from what is installed and running there: as a chat where its conversation can be read (Claude Code, Codex, Antigravity CLI, Hermes), otherwise as its screen. A new AI is recognized from a list updated every day, with no update to install.
 
-If you already use herdr, Orca or cmux, their agents show up in the app too, so you keep working in the tools you use now, each shown as working, waiting for you, or done.
+If you already use the Herdr TUI (0.9), Orca or cmux, their agents show up in the app too, so you keep working in the tools you use now, each shown as working, waiting for you, or done.
 
 ## Works with
 
@@ -38,7 +38,7 @@ If you already use herdr, Orca or cmux, their agents show up in the app too, so 
   - As a chat where its conversation can be read (Claude Code, Codex, Antigravity CLI, Hermes), otherwise as its screen
   - Started from the phone: any AI installed there, the ones you use most first
   - Plan usage left: Claude, Codex, Antigravity
-- **Where it runs:** herdr, Orca, cmux, tmux, iTerm2, Ghostty, macOS Terminal, Windows consoles — type and press keys from the phone; any other terminal: take the work over to the phone
+- **Where it runs:** Herdr TUI (0.9), Orca, cmux, tmux, iTerm2, Ghostty, macOS Terminal, Windows consoles — type and press keys from the phone; any other terminal: take the work over to the phone
 - **Local models:** Ollama, LM Studio
 - **Remote access:** Tailscale (SSH from your phone, and between your computers)
 
