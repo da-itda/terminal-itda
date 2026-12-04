@@ -2,6 +2,25 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.2 (2026-12-04)
+
+**Every AI on your computer shows on the phone, new work starts in one tap, and keys can be pressed together.**
+
+#### Why
+- Whether an AI showed on the phone depended on whether terminal-itda read its records and knew its terminal: Antigravity CLI in Ghostty showed only by name, with no conversation, always "ready", and couldn't be typed into
+- A new AI needed a new version of terminal-itda to be recognized
+- New work listed every AI with every variant, and starting the usual one took several taps
+- Keys pressed together (Codex's Shift+← for a question asked while it works) couldn't be sent from the phone
+
+#### What's changed
+- Antigravity CLI (agy): its conversations listed with their messages and whether it is working, its 5-hour and weekly usage on the phone, started from the phone as a chat, and used to check off to-dos where neither Claude nor Codex is
+- An AI whose records aren't read shows its terminal's screen in the chat instead of nothing
+- The list of AI programs is published with the releases and fetched each day, so a new AI is recognized without an update (it can only run that AI itself)
+- Ghostty (macOS): AIs in it can be typed into from the phone, every key included
+- New work: the AIs installed on the computer, the most used first, each with its own options (full access, continuing the folder's last conversation) and the starts used lately or saved
+- Keys pressed together: the phone's ⇧ ⌃ ⌥ reach herdr, tmux, iTerm2, Ghostty and Orca
+- A long conversation whose title is far from both ends of its record stays in the list
+
 ## 1.0.1 (2026-12-03)
 
 **To-dos follow a renamed folder, a deleted one is asked about, and the desktop app checks off AI work itself.**
