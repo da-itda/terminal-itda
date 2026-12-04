@@ -2,7 +2,9 @@
 
 Your computer's AI at work, live in your pocket.
 
-terminal-itda lets you follow and steer Claude Code and Codex on your computer from your phone. Start a task at your desk, walk away, and pick it up on the phone: read the replies, answer its questions, send the next instruction. You get a notification when the work is done.
+terminal-itda is a remote control for the AI coding agents on your computer — Claude Code, Codex, Antigravity CLI, Gemini CLI, Hermes and any other you run in herdr, tmux, Ghostty or a plain terminal — from your iPhone or Android phone. Start a task at your desk, walk away, and pick it up on the phone: read the replies, answer its questions, send the next instruction. You get a notification when the work is done.
+
+Unlike a single AI's own remote control (Claude Code Remote Control, Antigravity Remote Control), it brings every AI and every computer you use into one app, and new work can be started from the phone.
 
 It has two parts: a phone app, and a small program you install on your computer. This repository has the computer program. The source code is not public.
 
