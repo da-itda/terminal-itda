@@ -4,7 +4,7 @@ What changed in terminal-itda for your computer, and why. Each version is also o
 
 ## 1.0.2 (2026-12-04)
 
-**Every AI on your computer shows on the phone, new work starts in one tap, and keys can be pressed together.**
+**Any AI on your computer, now on your phone.**
 
 #### Why
 - Whether an AI showed on the phone depended on whether terminal-itda read its records and knew its terminal: Antigravity CLI in Ghostty showed only by name, with no conversation, always "ready", and couldn't be typed into
