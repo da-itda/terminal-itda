@@ -2,6 +2,22 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.5 (2026-12-18)
+
+**Answer Claude from your phone in any terminal 💬 Plus split herdr panes told apart from one conversation opened twice**
+
+When Claude asks you something in a terminal whose screen can't be read (Ghostty), the question now reaches your phone as a card you answer with a tap. Also in this release:
+
+- A herdr pane split off beside another is marked **+pane**, so you can tell which is which
+- "Open twice" only when two places really write the same conversation
+
+#### New in this release
+
+- 💬 **Questions from Ghostty:** Claude's multiple-choice questions come from its record as cards, one at a time ("1/2"), then **Submit answers**. Your choice is typed into the terminal as its number. Questions where you pick several still ask you to answer in the terminal.
+- 🪟 **+pane:** In a herdr tab with more than one AI, the first is the main one and the others show **+pane**, **+pane 2** on the phone, in the list and in the chat title.
+- ⚠️ **Open twice, for real:** When herdr names one conversation for two panes, each pane's own Claude is asked which it writes. Only the same conversation in both is marked **Open twice**, and the tag says which one is the **+pane**.
+
+
 ## 1.0.4 (2026-12-18)
 
 **One tap tidies your to-dos ✨ Plus a live count of your AIs and a finished-work page**
