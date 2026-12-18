@@ -2,6 +2,20 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.3 (2026-12-18)
+
+**Fixes memory use that kept growing, and finished work you have already seen stays seen.**
+
+#### Why
+- The background service kept growing in memory while AIs worked: on a Mac running several Claude Code sessions for six days it reached 13 GB. It read the end of each working conversation's record again every second, up to 32 MB, and copied long records (images) over and over
+- Work already seen on the computer, or opened on a phone, came back under "Needs you" after signing in again, on another phone, or after a restart
+
+#### What's changed
+- Memory: a conversation's record is read only where it grew, and long records are no longer copied over and over (startup reading went from 11.6 GB to 0.56 GB on that Mac; the service stays around 60 MB)
+- herdr: an AI's state is taken as herdr gives it, so work finished while its pane was on the screen isn't held as unseen
+- cmux: a notification read on the computer leaves the work seen
+- Finished work opened on a phone is remembered on the computer (in ~/.itda/seen.json) and shows as seen on every phone and the desktop app, after a restart too
+
 ## 1.0.2 (2026-12-04)
 
 **Any AI on your computer, now on your phone.**
