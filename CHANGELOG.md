@@ -2,6 +2,20 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.4 (2026-12-18)
+
+**One button tidies your to-dos: what the AIs finished is checked off, and what they left is listed at the top.**
+
+#### Why
+- With many projects and conversations, it was hard to see where something was finished and what was still left
+- Finished to-dos and what the conversations left were two separate steps
+
+#### What's changed
+- [Organize to-dos] in the to-do app (phone and desktop): this computer looks at its AI conversations since the last time (at most a day), checks off the to-dos they finished, and puts what they left at the top of each project as one-line to-dos, with who does it (you or an AI) and which conversation it came from; undo puts it back
+- It runs only when you press it, through your own Claude, Codex or Antigravity with nothing saved; conversations stay on this computer, only the one-line to-dos go to your phone, end-to-end encrypted
+- The line over the to-do list shows how many AIs are working, waiting for you and finished
+- The desktop to-do app: finished work on its own page by day and project, a cleaner list, and no name in the title bar
+
 ## 1.0.3 (2026-12-18)
 
 **Fixes memory use that kept growing, and finished work you have already seen stays seen.**
