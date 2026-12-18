@@ -4,17 +4,24 @@ What changed in terminal-itda for your computer, and why. Each version is also o
 
 ## 1.0.4 (2026-12-18)
 
-**One button tidies your to-dos: what the AIs finished is checked off, and what they left is listed at the top.**
+**One tap tidies your to-dos ✨ Plus a live count of your AIs and a finished-work page**
 
-#### Why
-- With many projects and conversations, it was hard to see where something was finished and what was still left
-- Finished to-dos and what the conversations left were two separate steps
+Press **Organize to-dos** and your computer reads what its AIs did since last time: finished to-dos get checked off, and what they left lands at the top of each project. Also in this release:
 
-#### What's changed
-- [Organize to-dos] in the to-do app (phone and desktop): this computer looks at its AI conversations since the last time (at most a day), checks off the to-dos they finished, and puts what they left at the top of each project as one-line to-dos, with who does it (you or an AI) and which conversation it came from; undo puts it back
-- It runs only when you press it, through your own Claude, Codex or Antigravity with nothing saved; conversations stay on this computer, only the one-line to-dos go to your phone, end-to-end encrypted
-- The line over the to-do list shows how many AIs are working, waiting for you and finished
-- The desktop to-do app: finished work on its own page by day and project, a cleaner list, and no name in the title bar
+- See how many AIs are working, waiting for you, and finished, right above the list
+- Finished work gets its own page, grouped by day and project
+- A cleaner to-do list on the phone and in the desktop app
+
+> **Phone app:** Organize on the phone needs app 1.2.2, rolling out in the stores. The desktop to-do app has it today.
+
+#### New in this release
+
+- ✨ **Organize to-dos:** One button does both: it checks off what your AIs finished and adds what they left as one-line to-dos, marked *you* or *AI*, with the conversation each came from. Undo puts everything back.
+- 🔒 **Stays on your computer:** It runs only when you press it, through your own Claude, Codex or Antigravity, with nothing saved. Only the one-line to-dos reach your phone, end-to-end encrypted.
+- 🟢 **Your AIs at a glance:** The line above the list shows how many AIs are working, waiting for you and finished.
+- ✅ **Finished work page:** By day and project ("Fixed memory · Released 1.0.3"). Tap a project to see each to-do and when it was done.
+- 🖥️ **Desktop to-do app:** Finished work opens beside the sidebar, the title bar shows only the window buttons, and the list lines up cleanly.
+
 
 ## 1.0.3 (2026-12-18)
 
@@ -29,6 +36,7 @@ What changed in terminal-itda for your computer, and why. Each version is also o
 - herdr: an AI's state is taken as herdr gives it, so work finished while its pane was on the screen isn't held as unseen
 - cmux: a notification read on the computer leaves the work seen
 - Finished work opened on a phone is remembered on the computer (in ~/.itda/seen.json) and shows as seen on every phone and the desktop app, after a restart too
+
 
 ## 1.0.2 (2026-12-04)
 
@@ -48,6 +56,7 @@ What changed in terminal-itda for your computer, and why. Each version is also o
 - New work: the AIs installed on the computer, the most used first, each with its own options (full access, continuing the folder's last conversation) and the starts used lately or saved
 - Keys pressed together: the phone's ⇧ ⌃ ⌥ reach herdr, tmux, iTerm2, Ghostty and Orca
 - A long conversation whose title is far from both ends of its record stays in the list
+
 
 ## 1.0.1 (2026-12-03)
 
