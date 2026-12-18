@@ -1,54 +1,52 @@
-# terminal-itda
+<p align="center">
+  <img src=".github/readme/icon.png" width="80" height="80" alt="terminal-itda icon" />
+</p>
 
-Your computer's AI at work, live in your pocket.
+<h1 align="center">terminal-itda</h1>
 
-terminal-itda is a remote control for the AI coding agents on your computer — Claude Code, Codex, Antigravity CLI, Gemini CLI, Hermes and any other you run in herdr, tmux, Ghostty or a plain terminal — from your iPhone or Android phone. Start a task at your desk, walk away, and pick it up on the phone: read the replies, answer its questions, send the next instruction. You get a notification when the work is done.
+<p align="center"><b>Your computer's AI at work, live in your pocket.</b></p>
 
-Unlike a single AI's own remote control (Claude Code Remote Control, Antigravity Remote Control), it brings every AI and every computer you use into one app, and new work can be started from the phone.
+<p align="center">
+  <a href="#install"><b>Install</b></a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.newer.terminalitda">Android</a> ·
+  <a href="https://apps.apple.com/app/id6827886220">iPhone</a> ·
+  <a href="https://newer.co.kr/terminalitda/">Website</a> ·
+  <a href="#troubleshooting">Help</a> ·
+  <a href="README.ko.md">한국어</a>
+</p>
 
-It has two parts: a phone app, and a small program you install on your computer. This repository has the computer program. The source code is not public.
+<p align="center">
+  <img src=".github/readme/demo-en.webp" width="100%" alt="A Claude Code task finishes in the terminal on the computer; the phone gets a notification, opens the chat, and sends the next instruction, which appears in the terminal" />
+</p>
 
-**Phone app:** [Android (Google Play)](https://play.google.com/store/apps/details?id=com.newer.terminalitda) · [iPhone (App Store)](https://apps.apple.com/app/id6827886220)<br>
-**Website:** https://newer.co.kr/terminalitda/<br>
-**What's new:** [releases](https://github.com/da-itda/terminal-itda/releases) · [CHANGELOG](CHANGELOG.md)<br>
-**Contact:** [customer@newer.co.kr](mailto:customer@newer.co.kr)
+Start a task with Claude Code or Codex at your desk. When it finishes, or asks you something, your phone tells you. Read what it did, answer, and send the next step from the phone; it goes straight into the same terminal on your computer.
 
-## What you can do from the phone
+terminal-itda has two parts: the phone app, and a small program on your computer (this repository has its installer and releases).
 
-- See what each AI is working on, on every computer you connect
-- Read the conversation and reply in a chat view, or open the real terminal
-- Get a notification when a task finishes or needs your answer; it goes away once you've looked
-- Notifications reach your watch too (Wear OS, Galaxy Watch, Apple Watch): no watch app needed
-- Answer the AI's questions (run this command? which option?) with a tap: the choices show on the phone
-- Send photos, screenshots or clipboard images for the AI to look at
-- Tap a file the AI mentions (`docs/PLAN.md:12`) to read it from the computer
-- See how much of your Claude, Codex and Antigravity plan is left, and when it resets
-- Keep a laptop awake, even with the lid closed, and see its battery and heat (Pro)
+## Why
 
-Whatever AI you run on your computer shows in the app, found from what is installed and running there: as a chat where its conversation can be read (Claude Code, Codex, Antigravity CLI, Hermes), otherwise as its screen. A new AI is recognized from a list updated every day, with no update to install.
+AI coding agents work for minutes at a time and then stop to wait for you. Step away from the desk and the work stops too. terminal-itda keeps it going: you see when it's done, and you can answer from wherever you are.
 
-If you already use the Herdr TUI (0.9), Orca or cmux, their agents show up in the app too, so you keep working in the tools you use now, each shown as working, waiting for you, or done.
+- **Not another AI.** It doesn't sell tokens or change your AI. It shows the agents you already run, signed in with your own plans.
+- **Your conversations stay on your computer.** The phone reads them from the computer when you open them, end-to-end encrypted.
+- **Keep the tools you use.** herdr, tmux, Ghostty, iTerm2, Orca, cmux, or a plain terminal.
 
-## Works with
+## What you get
 
-- **Phones:** Android (Google Play), iPhone (App Store)
-- **Watches:** notifications on Wear OS, Galaxy Watch and Apple Watch (no watch app needed)
-- **Computers:** macOS 13 or later, Linux with systemd, Windows 10 (1809) or later; Intel/AMD and ARM
-- **AI on your computer:** whatever AI you run there shows on your phone — found from what is installed and running, not from a fixed list. New AIs are recognized from a list updated every day, with no update to install
-  - As a chat where its conversation can be read (Claude Code, Codex, Antigravity CLI, Hermes), otherwise as its screen
-  - Started from the phone: any AI installed there, the ones you use most first
-  - Plan usage left: Claude, Codex, Antigravity
-- **Where it runs:** Herdr TUI (0.9), Orca, cmux, tmux, iTerm2, Ghostty, macOS Terminal, Windows consoles — type and press keys from the phone; any other terminal: take the work over to the phone
-- **Local models:** Ollama, LM Studio
-- **Remote access:** Tailscale (SSH from your phone, and between your computers)
+- **Every AI, every computer, one app.** Claude Code, Codex, Antigravity CLI, OpenCode, Hermes and any other AI you run, on Mac, Windows and Linux.
+- **A notification when it's done.** Or when it needs your answer, on your watch too. It goes away once you've looked.
+- **Answer with a tap.** "Run this command?" "Which option?" The choices show on the phone.
+- **Hand off to-dos.** Write a to-do and give it to the AI; it's checked off when the work is done.
+- **Keep the laptop working.** Close the lid and the work goes on (Pro).
+- **Plan usage at a glance.** How much of your Claude, Codex and Antigravity plan is left, and when it resets.
 
-## Get started
+## Install
 
-**1. Install the app on your phone.** [Android (Google Play)](https://play.google.com/store/apps/details?id=com.newer.terminalitda); [iPhone (App Store)](https://apps.apple.com/app/id6827886220).
+**1. Get the app.** [Android (Google Play)](https://play.google.com/store/apps/details?id=com.newer.terminalitda) · [iPhone (App Store)](https://apps.apple.com/app/id6827886220)
 
-**2. Install terminal-itda on your computer.** Open a terminal and paste one line.
+**2. Install on your computer.** Open a terminal and paste one line:
 
-macOS or Linux:
+macOS · Linux:
 
 ```sh
 curl -fsSL https://github.com/da-itda/terminal-itda/releases/latest/download/install.sh | sh
@@ -60,61 +58,69 @@ Windows (PowerShell):
 irm https://github.com/da-itda/terminal-itda/releases/latest/download/install.ps1 | iex
 ```
 
-The installer asks before it changes anything. It sets terminal-itda to start when you log in and, at the end, shows a QR code.
+The installer asks before it changes anything, starts terminal-itda when you log in, and shows a QR code at the end.
 
-**3. Scan the QR code with the app.** Approve the phone on the computer, and the computer appears in the app.
+**3. Scan the QR code with the app** and approve the phone on the computer. Done.
 
-To connect another phone later, run `terminal-itda pair`.
+You don't need to download the files on the [releases](https://github.com/da-itda/terminal-itda/releases) page yourself: the command picks the right one.
 
-To update later, run `terminal-itda update` (or *Check for updates* in the menu). What changed in each version is in the [CHANGELOG](CHANGELOG.md).
+<details>
+<summary><b>Requirements</b></summary>
 
-On macOS and Windows, terminal-itda also has an icon in the menu bar (macOS) or the notification area (Windows). Its menu shows the connected phones, work in progress and the computer's IP addresses (click one to copy it). From the same menu you can turn keep awake on or off, connect a smartphone, check for updates and install them, and quit terminal-itda.
-
-## Requirements
-
-- macOS, Linux with systemd (Ubuntu, Debian, Fedora, …), or Windows 10 (1809) or later
-- Claude Code or Codex, installed and signed in on the computer
-- The computer needs to be on and awake while you use it from the phone
-
-At home the phone connects to the computer over Wi-Fi. Elsewhere it goes through our relay server. Either way the connection is end-to-end encrypted between your phone and your computer, and the relay can't read it.
-
-If Windows Firewall asks about terminal-itda, allow it so phones on the same Wi-Fi can connect directly.
-
-## Commands
-
-`itda` is a short alias for `terminal-itda`.
-
-| Command | What it does |
-|---|---|
-| `terminal-itda status` | What is running and which phones are connected |
-| `terminal-itda pair` | Connect a phone |
-| `terminal-itda devices` | List connected phones (`devices remove <n>` to remove one) |
-| `terminal-itda tools` | herdr, Orca and cmux: which ones the app uses (`tools off orca`) |
-| `terminal-itda ssh` | Set up SSH from your phone through Tailscale (optional) |
-| `terminal-itda awake setup` | macOS: let it stay awake with the lid closed (asks for your password once) |
-| `terminal-itda todo app` | macOS, Windows: open the to-do app (your account's to-dos on the computer; downloaded the first time, linked with the phone's QR scan) |
-| `terminal-itda update` | Update to the latest version |
-| `terminal-itda service restart` | Restart the background service |
-| `terminal-itda uninstall` | Stop the service and undo setup |
-
-## Privacy
-
-- Your conversations stay on your computer. The app reads them from the computer when you open them; they aren't uploaded anywhere.
-- Your Claude and Codex logins never leave the computer. For plan usage, only the percentages and reset times go to your phone.
-- Images you send are saved on the computer in `~/.itda/uploads` and deleted after 7 days.
-- Notifications are encrypted on the computer and only your phone can read them.
+- macOS 13 or later, Linux with systemd, or Windows 10 (1809) or later; Intel/AMD or ARM
+- An AI coding agent installed and signed in (Claude Code, Codex, …)
+- The computer on and awake while you use it from the phone
+</details>
 
 ## Pricing
 
-terminal-itda is free with one computer. Pro connects more computers and keeps a laptop awake with the lid closed. Prices will be on the website.
-The AI tools themselves (Claude, Codex) are billed by their own providers.
+| | Free | Pro |
+|---|---|---|
+| Computers with terminal-itda | 1 | Unlimited |
+| SSH servers | 1 | Unlimited |
+| Notifications, chat, to-dos, plan usage | ✓ | ✓ |
+| Keep a laptop awake with the lid closed | | ✓ |
 
-## Help
+Pro's price is shown in the app, with a 14-day free trial. The AIs themselves are billed by their own providers.
 
-Questions, problems or ideas: [customer@newer.co.kr](mailto:customer@newer.co.kr)
+## Troubleshooting
 
-When something doesn't work, `terminal-itda status` usually shows why. Include its output in your email.
+<details>
+<summary><b>The computer doesn't show up in the app</b></summary>
+
+Run `terminal-itda status` on the computer: it shows whether the service runs and which phones are connected. To connect the phone again, run `terminal-itda pair` and scan the new QR code.
+</details>
+
+<details>
+<summary><b>No notifications</b></summary>
+
+Allow notifications for terminal-itda in the phone's settings, then check `terminal-itda status` shows the phone. Notifications come when a task finishes or asks you something, not for every message.
+</details>
+
+<details>
+<summary><b>Windows asks about the firewall</b></summary>
+
+Allow it, so a phone on the same Wi-Fi can connect directly. Away from home it goes through our relay either way.
+</details>
+
+<details>
+<summary><b>The computer uses a lot of memory</b></summary>
+
+Versions before 1.0.3 could grow to several GB while AIs worked for days. Run `terminal-itda update`.
+</details>
+
+<details>
+<summary><b>Update, restart or uninstall</b></summary>
+
+`terminal-itda update` · `terminal-itda service restart` · `terminal-itda uninstall`. All commands: `terminal-itda help`.
+</details>
+
+Still stuck? Email [customer@newer.co.kr](mailto:customer@newer.co.kr) with the output of `terminal-itda status`.
+
+## Privacy
+
+Conversations and AI logins stay on your computer. Notifications are encrypted on the computer so only your phone can read them. Images you send are kept on the computer for 7 days.
 
 ---
 
-© Newer. terminal-itda is not open source. See [LICENSE](LICENSE).
+[What's new](CHANGELOG.md) · [Releases](https://github.com/da-itda/terminal-itda/releases) · © Newer. terminal-itda is not open source; see [LICENSE](LICENSE).
