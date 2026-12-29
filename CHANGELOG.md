@@ -2,6 +2,26 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.6 (2026-12-29)
+
+**Tidy to-dos from the work you left, not just the last day 🧹 Plus each project's version on its card**
+
+**Organize** now looks at the AI conversations open on your computer whose work is finished, however long ago they were last touched, so the things you forgot or put off come back. Also in this release:
+
+- The to-do list shows a card for each project, with its version and latest change
+- Conversations an AI is still working in wait until it finishes, and you're told how many
+
+#### New in this release
+
+- 🧹 **No day limit:** Organize no longer stops at the last 24 hours. It looks at the conversations open now (a herdr pane, a terminal session); a closed one is left out until you open it again. Each project is looked at since its own last organizing.
+- ⏳ **Finished work only:** A conversation whose AI is still working isn't organized. "2 conversations still being worked on" says why nothing came.
+- 🗂️ **Project cards:** The list of all is one card per project: its name, version, latest change and its first three to-dos, the organized ones first. Tap a card to open the project.
+- 🏷️ **Versions:** Read from the project's files and git on your computer (pubspec.yaml, package.json, version tags), and from what its conversations last said when you organize ("2.6.0 released").
+- 🖥️ **Desktop to-do app:** A failed organize says so, instead of "nothing to organize".
+
+> The project cards and versions need phone app 1.2.3 (coming to the stores). The desktop to-do app has them now.
+
+
 ## 1.0.5 (2026-12-18)
 
 **Answer Claude from your phone in any terminal 💬 Plus split herdr panes told apart from one conversation opened twice**
