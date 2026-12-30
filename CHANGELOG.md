@@ -2,6 +2,28 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.7 (2026-12-30)
+
+**Copy a project's to-dos in one click 📋 Plus the desktop to-do app no longer piles up processes on the Mac**
+
+**Copy** a project's to-dos from the copy icon beside its count, or pick several and press ⌘C, and paste them anywhere, grouped by project. Also in this release:
+
+- The desktop to-do app has its own icon, so it's told apart from terminal-itda in the Dock
+- A fix for the Mac and Linux: the desktop to-do app and the tray left every program they ran behind, until new programs couldn't start
+
+#### New in this release
+
+- 📋 **Copy a project:** The copy icon beside a project card's count copies all of its to-dos, the ones under "more" too, as the project's name and a line for each.
+- 🖱️ **Pick and copy (desktop):** ⌘-click (Ctrl-click on Windows) to pick one, Shift-click for a range, ⌘A for all; ⌘C or [Copy] copies them grouped by project. Esc clears.
+- 🎨 **Its own icon:** The desktop to-do app's icon is terminal-itda's >| with a green check, on the Mac and Windows.
+
+#### Fixed
+
+- 🧟 **No more leftover processes (Mac, Linux):** The desktop to-do app checks the computer's AIs every 15 seconds, and each finished check stayed behind as a zombie process, about 6 a minute. Left open for a day, the app held thousands, and other programs (a simulator build, for one) failed to start. Each check is now cleaned up when it ends, and stopped if it doesn't answer. The tray does the same for what its menu opens.
+
+> If the desktop to-do app has been open a long time, the update closes it and the leftover processes go with it.
+
+
 ## 1.0.6 (2026-12-29)
 
 **Tidy to-dos from the work you left, not just the last day 🧹 Plus each project's version on its card**
