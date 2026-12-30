@@ -2,6 +2,27 @@
 
 What changed in terminal-itda for your computer, and why. Each version is also on the [releases page](https://github.com/da-itda/terminal-itda/releases).
 
+## 1.0.8 (2026-12-30)
+
+**A tray that keeps working 🛠️ Plus a Work list of only what's working now**
+
+The **tray** (the menu bar icon on the Mac, the notification-area icon on Windows) no longer freezes when terminal-itda is slow to answer, and comes back by itself if it closes. Also in this release:
+
+- The tray's Work list shows only the AIs working right now
+- The tray's update item works again on a computer where it had stopped answering
+
+#### Changed
+
+- 🟦 **Work, working only:** The tray's Work list shows the AIs working right now, nothing waiting, idle or done. Each line is there to read; the arrow that opened a terminal is gone.
+
+#### Fixed
+
+- 🧊 **No more frozen tray:** The tray asked terminal-itda for its status and waited as long as it took. One question left unanswered froze the whole tray: clicks did nothing and a new version wasn't noticed. Now it gives up after 5 seconds and asks again next time.
+- 🔁 **The icon comes back:** If the tray closes while terminal-itda runs, it's opened again 10 seconds later. Quit from its menu still closes it, and one that keeps closing at once isn't opened again.
+
+> On a computer whose tray had stopped answering, update from a terminal: `terminal-itda update`.
+
+
 ## 1.0.7 (2026-12-30)
 
 **Copy a project's to-dos in one click 📋 Plus the desktop to-do app no longer piles up processes on the Mac**
